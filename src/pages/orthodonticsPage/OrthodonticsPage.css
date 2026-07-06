@@ -1,0 +1,96 @@
+.orthodontics-header{
+    background:#0b5ed7;
+    padding:5px;
+    text-align:center;
+}
+
+.orthodontics-logo{
+    color:#fff;
+    font-size:32px;
+}
+
+.orthodontics-title{
+    text-align:center;
+    font-size:40px;
+    color:#0b5ed7;
+    margin-bottom:15px;
+}
+
+.orthodontics-text{
+    text-align:center;
+    font-size:18px;
+    color:#555;
+    margin-bottom:40px;
+}
+
+.orthodontics-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    list-style:none;
+    padding:0;
+    margin-top:40px;
+}
+
+.orthodontics-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.orthodontics-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.orthodontics-card a{
+    display:block;
+    text-decoration:none;
+    color:#222;
+}
+
+.orthodontics-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.orthodontics-card h3{
+    padding:18px;
+    text-align:center;
+    font-size:22px;
+}
+
+.orthodontics-card-description {
+    margin-top: 10px;
+    padding: 0 15px 20px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    text-align: center;
+}
+
+.orthodontics-card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.orthodontics-btn{
+    display:block;
+    width:220px;
+    margin:50px auto 0;
+    text-align:center;
+    text-decoration:none;
+    color:#fff;
+    background:#0b5ed7;
+    padding:15px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.orthodontics-btn:hover{
+    background:#084298;
+}
